@@ -1,0 +1,3 @@
+
+minimum_balance=10000
+
