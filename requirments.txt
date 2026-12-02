@@ -1,1 +1,3 @@
-minumim_balance=5000
+
+minimum_balance=10000
+
