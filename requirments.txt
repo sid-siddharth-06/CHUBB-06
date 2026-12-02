@@ -1,0 +1,1 @@
+minumim_balance=5000
